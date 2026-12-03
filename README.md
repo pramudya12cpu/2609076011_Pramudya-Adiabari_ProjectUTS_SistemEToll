@@ -111,7 +111,7 @@ Selesai
 ```
 
 ## Diagram Alir (Flowchart)
-
+<img width="1009" height="1002" alt="flowchart drawio" src="https://github.com/user-attachments/assets/1de21e4a-16dc-4c73-948a-5d1c12865d8b" />
 
 
 ## Menjalankan Program
