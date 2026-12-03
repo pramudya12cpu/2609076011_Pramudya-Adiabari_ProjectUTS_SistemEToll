@@ -68,7 +68,7 @@ Selesai
 ```
 
 ## Diagram Alir (Flowchart)
-
+[dokumen/flowchart.png]
 
 
 ## Menjalankan Program
