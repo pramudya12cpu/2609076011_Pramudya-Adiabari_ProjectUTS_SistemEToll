@@ -68,7 +68,8 @@ Selesai
 ```
 
 ## Diagram Alir (Flowchart)
-[dokumen/flowchart.png]
+<img width="1009" height="1002" alt="flowchart drawio" src="https://github.com/user-attachments/assets/07a897dc-942e-401d-a43b-032d25d69ad8" />
+
 
 
 ## Menjalankan Program
